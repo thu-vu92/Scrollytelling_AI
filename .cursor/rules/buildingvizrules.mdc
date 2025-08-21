@@ -1,0 +1,10 @@
+---
+alwaysApply: true
+---
+1. Keep code modular.
+2. Use D3 join pattern and responsive SVGs.
+3. All charts must be responsive and created with d3, not with static HTML. Always include working tooltips and add chart sources at bottom. Different charts that can be connected through scrolling should be handled with proper transition.
+4. Cursor is **not allowed to modify any original data files** (`data/*.csv`, `data/*.txt`).
+5. Accessibility: charts must remain legible and narrative readable.
+6. Favor clarity over cleverness in code; small, composable functions.
+7. Do not change unrelated code when you're trying to fix something.
