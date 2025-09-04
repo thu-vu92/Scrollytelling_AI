@@ -1,0 +1,8 @@
+{
+  "gpt4_training_cost_usd_millions": 100,
+  "gpt4_training_energy_gwh": 50,
+  "equivalence_city": "San Francisco",
+  "equivalence_days_powered": 3,
+  "notes": "Use as-provided figures; do not recompute unless given updated numbers.",
+  "sources": []
+} 

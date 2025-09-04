@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Energy Consumption: A Visual Story</title>
+  <meta name="description" content="An interactive exploration of energy consumption in AI training and inference">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <h1>AI Energy Consumption</h1>
+      <p class="subtitle">A visual exploration of the environmental impact of artificial intelligence</p>
+      <button class="sources-button" aria-label="View data sources">
+        <span>Sources</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="scroller">
+    <div class="viz-container" id="viz">
+      <div class="viz-content" id="viz-content">
+        <!-- Visualizations will be dynamically inserted here -->
+      </div>
+    </div>
+
+    <div class="steps-container" id="steps">
+      <!-- Scene 1: Training Energy -->
+      <div class="step" data-scene="s1">
+          <h2>Training is massive—but it's a one-time cost</h2>
+          <p>Estimates suggest training GPT-4 cost over $100M and used 50 GWh—enough to power San Francisco for 3 days.</p>
+        </div>
+
+      <!-- Scene 2: Inference Dominance -->
+      <div class="step" data-scene="s2">
+          <h2>Inference dominates energy use</h2>
+        <p>Across AI, ~80–90% of compute is spent on inference rather than training.</p>
+        </div>
+
+      <!-- Scene 2a: GPT-4o Case -->
+      <div class="step" data-scene="s2a">
+        <h2>Scale of daily inference</h2>
+        <p>One GPT-4o short query ≈ 0.42 Wh. At 700M queries/day, annual impacts add up.</p>
+        </div>
+
+      <!-- Scene 2b: Mistral Case -->
+      <div class="step" data-scene="s2b">
+        <h2>Mistral's environmental disclosure</h2>
+        <p>Mistral discloses training footprint for Large 2 and marginal impacts per 400-token response in Le Chat.</p>
+        </div>
+
+      <!-- Scene 2c: Energy Drivers -->
+      <div class="step" data-scene="s2c">
+          <h2>What drives inference energy?</h2>
+          <p>Energy scales with prompt length, model size/architecture, and deployment setup.</p>
+        </div>
+
+      <!-- Scene 3: Data Centers -->
+      <div class="step" data-scene="s3">
+        <h2>How much electricity from data centers is used for AI?</h2>
+          <p>US data centers' 2024 electricity use is comparable to Thailand. AI-specific electricity may rise to 165–326 TWh by 2028.</p>
+        </div>
+
+      <!-- Scene 4: Rebound Effects -->
+      <div class="step" data-scene="s4">
+        <h2>Rebound effects (Jevons Paradox)</h2>
+        <p>Greater efficiency can increase total consumption when usage explodes.</p>
+        </div>
+
+      <!-- Scene 5: Actions -->
+      <div class="step" data-scene="s5">
+          <h2>What can be done?</h2>
+          <p>Set per-inference thresholds (energy, water, CO₂e). Pursue sparsity/quantization, better hardware, cleaner power, cooling & heat reuse.</p>
+        </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <h3>What can be done?</h3>
+      <div class="action-checklist">
+        <!-- Action items will be populated by JavaScript -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sources Modal -->
+  <div class="modal" id="sources-modal" aria-hidden="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Data Sources</h2>
+        <button class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="sources-list">
+        <!-- Sources will be populated by JavaScript -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading indicator -->
+  <div class="loading-indicator" id="loading">
+    <div class="loading-spinner"></div>
+    <p>Loading visualizations...</p>
+  </div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html> 

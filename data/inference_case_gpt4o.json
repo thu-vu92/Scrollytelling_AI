@@ -1,0 +1,11 @@
+{
+  "wh_per_query": 0.42,
+  "queries_per_day_millions": 700,
+  "provided_equivalences": {
+    "us_homes_electricity_equiv": 35000,
+    "freshwater_evap_people_drinking_needs": 1200000,
+    "forest_equiv_city": "Chicago"
+  },
+  "notes": "Use provided equivalences verbatim.",
+  "sources": []
+} 

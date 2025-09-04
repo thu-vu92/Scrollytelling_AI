@@ -1,0 +1,14 @@
+{
+  "us_dc_2024_equiv_country": "Thailand",
+  "ai_specific_twh_2024_min": 53,
+  "ai_specific_twh_2024_max": 76,
+  "ai_specific_twh_2028_min": 165,
+  "ai_specific_twh_2028_max": 326,
+  "share_us_electricity_datacenters_2024": null,
+  "share_us_electricity_datacenters_2028_tripled": true,
+  "share_ai_within_datacenters_2028_gt_50pct": true,
+  "sources": [
+    "https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/",
+    "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+  ]
+} 

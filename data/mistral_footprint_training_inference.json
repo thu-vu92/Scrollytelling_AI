@@ -1,0 +1,19 @@
+{
+  "training_large2": {
+    "year_as_of": "2025-01",
+    "ghg_ktco2e": 20.4,
+    "water_m3": 281000,
+    "resource_depletion_kg_sb_eq": 660
+  },
+  "inference_lechat_400tokens": {
+    "gco2e": 1.14,
+    "water_ml": 45,
+    "resource_depletion_mg_sb_eq": 0.16,
+    "equivalences": {
+      "gco2e_to_streaming_seconds": 10,
+      "water_ml_to_pink_radish": 1,
+      "sb_eq_to_two_cent_coin": 1
+    }
+  },
+  "source": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai"
+} 
